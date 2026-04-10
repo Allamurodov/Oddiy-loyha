@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, #000, #444);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.headers img{
+    width: 100px;
+    height: 100px;
+    padding: 20px;
+    object-fit: cover;
+}
+
+.headers {
+    display: flex;
+    align-items: center; 
+    text-align: center;
+    justify-content: center;
+    gap: 10px;          
+}
+
+.headers p {
+    font-size: 18px;
+    padding: 10px;
+}
+
+/* VIDEO */
+.video {
+    text-align: center;
+    margin: 20px;
+}
+
+.video video {
+    width: 80%;
+    border-radius: 10px;
+}
+
+/* PRODUCT */
+.product {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.product img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+.info h2 {
+    margin: 50px;
+}
+
+.info h3 {
+    color: green;
+}
+
+.products {
+    display: flex;
+    gap: 20px;           /* kartalar orasidagi masofa */
+    justify-content: center; /* markazga olish */
+    flex-wrap: wrap;     /* sig'masa pastga tushadi */
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+    width: 300px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.btn {
+    background: green;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: darkgreen;
+}
+
+/* ORDER FORM */
+.order {
+    text-align: center;
+    background: #fff;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.order input {
+    display: block;
+    width: 60%;
+    margin: 10px auto;
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.order button {
+    background: green;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.order button:hover {
+    background: darkgreen;
+}
+
+.birnima {
+    display: flex;
+    align-items: center; 
+    text-align: center;
+    justify-content: center;
+    gap: 10px;  
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: black;
+    color: white;
+}
